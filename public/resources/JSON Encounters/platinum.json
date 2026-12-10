@@ -5324,13 +5324,13 @@
         },
         "3": {
           "number": "284",
-          "minLevel": "45",
+          "minLevel": "35",
           "maxLevel": "55",
           "rate": "0.04"
         },
         "4": {
           "number": "284",
-          "minLevel": "45",
+          "minLevel": "35",
           "maxLevel": "55",
           "rate": "0.01"
         },
