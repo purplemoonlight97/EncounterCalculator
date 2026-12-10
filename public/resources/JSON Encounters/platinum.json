@@ -5236,12 +5236,12 @@
       "Walk": {
         "0": {
           "number": "315",
-          "minLevel": "49",
+          "minLevel": "48",
           "rate": "0.2"
         },
         "1": {
           "number": "315",
-          "minLevel": "50",
+          "minLevel": "49",
           "rate": "0.2"
         },
         "2": {
