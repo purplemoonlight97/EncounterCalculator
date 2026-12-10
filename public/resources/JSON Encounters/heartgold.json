@@ -18906,7 +18906,7 @@
         "Super Rod": {
             "variables": {
                 "hgssSafariBlocks": "0,0,0,15|0,0,0,20",
-                "hgssSafariSlots": "|130,42,130,45|",
+                "hgssSafariSlots": "|341,42,341,45|",
                 "ability": "static|magnet pull|keen eye|intimidate|hustle|pressure|vital spirit|cute charm"
             },
             "0": {
