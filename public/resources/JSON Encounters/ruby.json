@@ -8136,7 +8136,7 @@
         "rate": "0.6"
       },
       "1": {
-        "number": "366",
+        "number": "170",
         "minLevel": "20",
         "maxLevel": "30",
         "rate": "0.3"
@@ -8148,13 +8148,13 @@
         "rate": "0.05"
       },
       "3": {
-        "number": "366",
+        "number": "369",
         "minLevel": "30",
         "maxLevel": "35",
         "rate": "0.04"
       },
       "4": {
-        "number": "366",
+        "number": "369",
         "minLevel": "30",
         "maxLevel": "35",
         "rate": "0.01"
