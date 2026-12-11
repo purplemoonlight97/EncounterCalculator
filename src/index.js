@@ -2629,7 +2629,7 @@ const App = () => {
             let male = 0;
             let female = 0;
             if (malePercent[0] !== "err" && pokemon.gender){ //gender to deal with
-              if (pokemon.gender === 0 || pokemon.gender === 8){ //all one gender pokemon
+              if (pokemon.gender == 0 || pokemon.gender == 8){ //all one gender pokemon
                 male = malePercent[8-pokemon.gender];
                 female = 1 - male;
               } else if (e.genderBias === "female"){ //male cute charm bias
